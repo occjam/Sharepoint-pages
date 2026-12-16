@@ -2387,7 +2387,7 @@
           "week": 5,
           "start": "2026-12-27",
           "end": "2027-01-02",
-          "flights": 112,
+          "flights": 111,
           "note": ""
         }
       ]
@@ -2441,42 +2441,42 @@
           "week": 1,
           "start": "2026-12-27",
           "end": "2027-01-02",
-          "flights": 39,
+          "flights": 38,
           "note": ""
         },
         {
           "week": 2,
           "start": "2027-01-03",
           "end": "2027-01-09",
-          "flights": 136,
+          "flights": 138,
           "note": ""
         },
         {
           "week": 3,
           "start": "2027-01-10",
           "end": "2027-01-16",
-          "flights": 123,
+          "flights": 122,
           "note": ""
         },
         {
           "week": 4,
           "start": "2027-01-17",
           "end": "2027-01-23",
-          "flights": 124,
+          "flights": 122,
           "note": ""
         },
         {
           "week": 5,
           "start": "2027-01-24",
           "end": "2027-01-30",
-          "flights": 123,
+          "flights": 121,
           "note": ""
         },
         {
           "week": 6,
           "start": "2027-01-31",
           "end": "2027-02-06",
-          "flights": 16,
+          "flights": 15,
           "note": ""
         }
       ]
@@ -2537,35 +2537,35 @@
           "week": 1,
           "start": "2027-01-31",
           "end": "2027-02-06",
-          "flights": 112,
+          "flights": 107,
           "note": ""
         },
         {
           "week": 2,
           "start": "2027-02-07",
           "end": "2027-02-13",
-          "flights": 123,
+          "flights": 114,
           "note": ""
         },
         {
           "week": 3,
           "start": "2027-02-14",
           "end": "2027-02-20",
-          "flights": 124,
+          "flights": 117,
           "note": ""
         },
         {
           "week": 4,
           "start": "2027-02-21",
           "end": "2027-02-27",
-          "flights": 129,
+          "flights": 122,
           "note": ""
         },
         {
           "week": 5,
           "start": "2027-02-28",
           "end": "2027-03-06",
-          "flights": 17,
+          "flights": 16,
           "note": ""
         }
       ]
@@ -2598,7 +2598,7 @@
           "week": 4,
           "start": "2027-02-21",
           "end": "2027-02-27",
-          "flights": 253,
+          "flights": 251,
           "note": ""
         },
         {
@@ -2619,35 +2619,35 @@
           "week": 1,
           "start": "2027-02-28",
           "end": "2027-03-06",
-          "flights": 114,
+          "flights": 108,
           "note": ""
         },
         {
           "week": 2,
           "start": "2027-03-07",
           "end": "2027-03-13",
-          "flights": 131,
+          "flights": 123,
           "note": ""
         },
         {
           "week": 3,
           "start": "2027-03-14",
           "end": "2027-03-20",
-          "flights": 137,
+          "flights": 127,
           "note": ""
         },
         {
           "week": 4,
           "start": "2027-03-21",
           "end": "2027-03-27",
-          "flights": 133,
+          "flights": 127,
           "note": ""
         },
         {
           "week": 5,
           "start": "2027-03-28",
           "end": "2027-04-03",
-          "flights": 73,
+          "flights": 70,
           "note": ""
         }
       ]
@@ -2659,35 +2659,35 @@
           "week": 1,
           "start": "2027-02-28",
           "end": "2027-03-06",
-          "flights": 217,
+          "flights": 215,
           "note": ""
         },
         {
           "week": 2,
           "start": "2027-03-07",
           "end": "2027-03-13",
-          "flights": 256,
+          "flights": 254,
           "note": ""
         },
         {
           "week": 3,
           "start": "2027-03-14",
           "end": "2027-03-20",
-          "flights": 267,
+          "flights": 265,
           "note": ""
         },
         {
           "week": 4,
           "start": "2027-03-21",
           "end": "2027-03-27",
-          "flights": 258,
+          "flights": 260,
           "note": ""
         },
         {
           "week": 5,
           "start": "2027-03-28",
           "end": "2027-04-03",
-          "flights": 135,
+          "flights": 139,
           "note": ""
         }
       ]
